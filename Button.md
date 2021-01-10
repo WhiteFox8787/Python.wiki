@@ -1,3 +1,4 @@
+```Python
 #第一步, 先导入 tkinter 进来
 import tkinter as tk
 
@@ -35,3 +36,4 @@ Btn.pack()
 
 #第九步, 主窗口循环显示
 window.mainloop()
+```
