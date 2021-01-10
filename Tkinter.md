@@ -1,1 +1,1 @@
-[Label](https://github.com/WhiteFox8787/Python/wiki/Label)
+* Tkinter [Label](https://github.com/WhiteFox8787/Python/wiki/Label)
