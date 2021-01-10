@@ -1,1 +1,1 @@
-# Tkinter | [Label]
+* Tkinter | [Label]
