@@ -1,1 +1,1 @@
-* Label usage
+# Tkinter | [Label]
